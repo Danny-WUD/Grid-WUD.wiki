@@ -38,8 +38,8 @@ To sort your grids, store them in a <strong><span style="color: #008000;">4</spa
 <h1><span style="color: #ff0000;">* Menu item :  Settings --&gt; Grid WUD</span></h1>
 <strong style="color: #ff0000; line-height: 1.5;"><img class="alignnone size-full wp-image-834" src="http://wp.wistudat.be/wp-content/uploads/2016/05/admin-menu.png" alt="admin-menu" width="320" height="226" /></strong>
 <h1><strong style="color: #ff0000; line-height: 1.5;">* Grid WUD Options page</strong></h1>
-<strong>HELP FUNCTION</strong>
-<img class="alignnone size-full wp-image-795" src="http://wp.wistudat.be/wp-content/uploads/2015/12/tempo-19.png" alt="tempo" width="329" height="189" />
+<strong>HELP FUNCTION</strong><br>
+<img class="alignnone size-full wp-image-795" src="http://wp.wistudat.be/wp-content/uploads/2015/12/tempo-19.png" alt="tempo" width="329" height="189" /><br>
 Simply with a mouse over action on the <img class="alignnone wp-image-800 size-full" title="This will give you more information about the options." src="http://wp.wistudat.be/wp-content/uploads/2015/12/tempo-20.png" alt="tempo" width="13" height="20" /> you get more help about this option.
 
 <strong>LEFT SECTION</strong>
